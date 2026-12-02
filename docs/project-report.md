@@ -1,40 +1,70 @@
 # Project 021 — Responsive Developer Portfolio
 
-Date: 2026-12-02. Release state: LOCAL QA PASS; PUBLICATION PENDING. Personal learning: pending.
+**PASS — Implemented. Personal learning remains pending; this is not Completed.**
 
-## Delivered scope
+Verification date: 2026-12-02.
 
-A reusable responsive React/strict-TypeScript template with clearly fictional Mira Vale content, native project details, combined search/category filters, empty/reset states, mobile navigation, keyboard access and persistent light/dark theme. Skills, experience, education and contact sections distinguish examples from real achievements. Contact has no submission or real address.
+## Published application evidence
 
-## Architecture and decisions
+- Public repository: [021-responsive-developer-portfolio](https://github.com/davidkairu1999/021-responsive-developer-portfolio).
+- Verified application commit: [`3f3d968ff297d09a98f1adf795b0dbad360e274d`](https://github.com/davidkairu1999/021-responsive-developer-portfolio/commit/3f3d968ff297d09a98f1adf795b0dbad360e274d).
+- Matching successful validation/deployment: [GitHub Actions run 46922159161](https://github.com/davidkairu1999/021-responsive-developer-portfolio/actions/runs/46922159161).
+- Verified live HTTPS demonstration: [Responsive Developer Portfolio](https://davidkairu1999.github.io/021-responsive-developer-portfolio/).
+- The full 8-test browser suite passed against this live site on 2026-12-02, including project-specific functionality and responsive accessibility.
 
-Pure typed filtering, React local state, a runtime-validated namespaced theme storage adapter, semantic design tokens and local SVG illustrations. Native details avoids unnecessary modal complexity and preserves the reserved learner challenge. GitHub Pages base paths isolate the project demonstration from the professional portfolio.
+The application commit above identifies the tested implementation. Later documentation-only checkpoints do not change that implementation. The consolidated batch release ledger records each final published HEAD and its matching workflow, plus the separate portfolio and master-index release SHAs.
 
-## Evidence
+## Implemented scope
 
-Local npm ci, lint, strict typecheck, build and audit passed. Vitest: 21 tests in 3 files; V8 coverage 100% statements (49/49), branches (35/35), functions (20/20) and lines (37/37), excluding entrypoint/setup/declarations. Playwright: 8 production-browser tests passed, with no unexpected browser errors, no overflow at 375/768/1440 pixels and zero axe findings across six light/dark scans. npm audit reported zero known vulnerabilities. Final Vite JavaScript: 234.42 kB / 73.05 kB gzip; CSS: 16.61 kB / 4.43 kB gzip. See verification.md for methodology and corrected findings.
+A reusable fictional developer portfolio with responsive navigation, combined project filtering, native project details, and persistent light/dark theme. Personal review and independent practice remain pending.
 
-Repository: publication pending.
-Final SHA: pending.
-Matching workflow: pending.
-Verified live demonstration: pending.
-Portfolio integration: pending.
-Master-index integration: pending.
+Technologies: React 19, Strict TypeScript, Vite, CSS, Vitest, React Testing Library, Playwright, axe-core, ESLint, GitHub Actions, SVG, localStorage.
 
-## Screenshots and documentation
+## Architecture
 
-Actual screenshots are generated under `docs/screenshots/` by production-browser tests. Read README.md, architecture.md, verification.md, demo.md and learning-guide.md for reproducible setup, decisions, limitations and exercises.
+Typed fictional project records and pure filtering feed a React interface. A separate runtime-validated theme adapter handles namespaced browser storage; semantic CSS tokens and local SVG assets support responsive light/dark layouts.
 
-## Draft résumé evidence
+## Engineering challenges
 
-“Built a responsive React and strict TypeScript portfolio template with combined project filtering, resilient theme persistence and keyboard-accessible navigation; verified production layouts and accessibility with component and browser tests.”
+- Keeping filtering, empty results, mobile navigation, keyboard focus, and theme behavior consistent across screen sizes.
+- Preserving invalid theme preferences and explaining read/write failures without changing other projects’ storage.
+- Correcting mobile decorative overflow and accessible-name mismatches found by browser QA.
 
-This describes implementation evidence, not personal mastery, real client work, or completed independent study.
+## Technical decisions
 
-## Reserved learner challenge
+- Use native anchors and details for static-host navigation and project expansion.
+- Bundle authored SVG illustrations and use fictional content without a contact backend or real achievements.
+- Keep the project-detail dialog unimplemented for independent practice.
 
-Not implemented: accessible project-detail dialog with focus trapping, Escape dismissal and focus restoration. Personal documentation review, code walkthrough and independently implemented change remain pending.
+## Verification evidence
+
+- 21 unit/component tests passed in 3 files; V8 coverage 100% statements, branches, functions, and lines within the documented source scope.
+- 8 production Chromium tests passed, including persistence, keyboard navigation, filters, and storage failure paths.
+- Zero axe violations across light/dark scans at 375, 768, and 1440px; no unexpected browser/asset errors or document overflow.
+- Clean install, lint, strict typecheck, and production build passed; npm audit reported zero vulnerabilities.
+
+All required local commands ran: `npm ci`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, `npm run test:e2e`, `npm audit`. Coverage is measured unit/component coverage within each documented source scope; browser-only behavior is additional evidence. Automated accessibility checks do not establish full WCAG compliance.
+
+Actual functioning-application screenshots: [375px](screenshots/portfolio-375.png) · [768px](screenshots/portfolio-768.png) · [1440px](screenshots/portfolio-1440.png).
+
+## Documentation
+
+[Setup](../README.md), [architecture](architecture.md), [verification and production asset sizes](verification.md), [demo](demo.md), [learning guide](learning-guide.md), [release checkpoint](release.md).
 
 ## Limitations
 
-Fictional portfolio content and illustrative concept projects; no contact backend or real credentials. Theme storage can be blocked by the browser and is not synchronized across tabs. Chromium testing and automated accessibility scans cannot establish universal browser behavior or full WCAG conformance.
+Fictional content only; no contact backend. Browser-local theme storage can be blocked. No cross-tab theme synchronization or full assistive-technology certification is claimed.
+
+## Reserved independent challenge
+
+Add an accessible project-detail dialog with focus trapping, Escape dismissal, and focus restoration. **Unimplemented and reserved for the learner.**
+
+- Pending personal review: responsive Grid/Flexbox, semantic navigation, and accessible disclosure patterns.
+- Pending personal walkthrough: pure filtering, theme persistence, and browser failure handling.
+- Pending independent practice: an accessible project-detail dialog with focus trapping, Escape dismissal, and focus restoration.
+
+Documentation review: **pending**. Personal code walkthrough: **pending**. Independently implemented change: **pending**. No personal mastery or real commercial impact is claimed.
+
+## Evidence-based draft résumé bullet
+
+Built responsive developer portfolio using React and strict TypeScript; typed fictional project records and pure filtering feed a React interface. A separate runtime-validated theme adapter handles namespaced browser storage; semantic CSS tokens and local SVG assets support responsive light/dark layouts. Verified with 21 unit/component tests, 8 production-browser tests, responsive accessibility scans and a successful GitHub Pages deployment. This draft describes engineering evidence, not completed personal study.

@@ -25,3 +25,7 @@ Screenshots show synthetic content only. `public/images/` contains concept illus
 ## Deployment
 
 The requested destination is a GitHub Pages **project site** under `/021-responsive-developer-portfolio/`. Publication and HTTPS interaction verification are recorded separately in the project report. A guessed URL is not evidence of a working deployment.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.

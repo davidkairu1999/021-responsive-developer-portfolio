@@ -68,3 +68,7 @@ The contact is display-only. There is no backend, contact submission, analytics 
 **Not implemented:** add an accessible project-detail dialog with focus trapping, Escape dismissal and focus restoration. Current project details deliberately use native `<details>` and `<summary>`.
 
 Personal documentation review, code walkthrough and independent practice remain pending. Implementation does not establish personal mastery or Completed status.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](docs/release.md). Application status is **Implemented**; personal learning remains pending.

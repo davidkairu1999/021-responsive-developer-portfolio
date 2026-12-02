@@ -35,3 +35,7 @@ Final checked build: HTML **0.65 kB** (gzip **0.38 kB**); CSS **16.61 kB** (gzip
 ## Release boundary
 
 This local record does not by itself verify remote ownership, a published SHA, GitHub Actions, HTTPS deployment, portfolio integration or index synchronization. The release owner records those checks after publication. No personal learning gates are complete.
+
+## Verified release checkpoint
+
+The public repository, tested application SHA, successful workflow and verified live demonstration are recorded in [the release checkpoint](release.md). Application status is **Implemented**; personal learning remains pending.
